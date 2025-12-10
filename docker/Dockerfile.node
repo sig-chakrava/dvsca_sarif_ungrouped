@@ -1,0 +1,52 @@
+# Damn Vulnerable SCA - Node.js Dockerfile
+# Contains deliberately vulnerable Node.js base image and packages
+# DO NOT USE IN PRODUCTION!
+
+# Vulnerable base images - choose one:
+# FROM node:10.24.1-alpine  # EOL Node 10
+# FROM node:12.22.1-alpine  # Older Node 12
+FROM node:14.17.0-buster
+# node:14.17.0 contains OpenSSL, npm, and other vulnerabilities
+
+LABEL maintainer="SCAGoat Team"
+LABEL description="Vulnerable Node.js application for SCA testing"
+LABEL warning="DO NOT USE IN PRODUCTION"
+
+# Install vulnerable system packages
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    # Vulnerable OpenSSL
+    libssl1.1 \
+    # Vulnerable curl
+    curl \
+    # Git for npm dependencies
+    git \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+
+# Use older npm with vulnerabilities
+RUN npm install -g npm@6.14.8
+
+# Copy package files
+COPY package*.json ./
+COPY yarn.lock* ./
+
+# Install vulnerable dependencies
+RUN npm install --legacy-peer-deps --ignore-scripts=false
+
+# Copy application code
+COPY . .
+
+# Create node_modules volume for persistence
+VOLUME /app/node_modules
+
+# Vulnerable environment variables
+ENV NODE_ENV=development
+ENV DEBUG=*
+ENV NPM_CONFIG_LOGLEVEL=verbose
+
+# Expose Express port
+EXPOSE 3000
+
+# Run vulnerable application
+CMD ["npm", "run", "start:concurrent"]

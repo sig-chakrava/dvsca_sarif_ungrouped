@@ -1,0 +1,121 @@
+{
+    "name": "scagoat/damn-vulnerable-sca-php",
+    "description": "Damn Vulnerable SCA - PHP Dependencies for SCA Testing",
+    "type": "project",
+    "license": "MIT",
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "require": {
+        "php": ">=7.2",
+
+        "_comment_critical": "=== CRITICAL VULNERABILITIES ===",
+
+        "guzzlehttp/guzzle": "6.5.5",
+        "guzzlehttp/psr7": "1.7.0",
+        "symfony/http-kernel": "4.4.18",
+        "symfony/security-http": "4.4.18",
+        "laravel/framework": "7.30.4",
+        "monolog/monolog": "1.25.5",
+
+        "_comment_high": "=== HIGH SEVERITY VULNERABILITIES ===",
+
+        "twig/twig": "2.14.3",
+        "smarty/smarty": "3.1.39",
+        "phpmailer/phpmailer": "6.1.7",
+        "swiftmailer/swiftmailer": "6.2.4",
+        "league/flysystem": "1.1.3",
+        "intervention/image": "2.5.1",
+
+        "_comment_serialization": "=== SERIALIZATION VULNERABILITIES ===",
+
+        "jms/serializer": "3.11.0",
+        "symfony/serializer": "4.4.18",
+        "zendframework/zend-serializer": "2.10.0",
+
+        "_comment_xml": "=== XML PROCESSING (XXE) ===",
+
+        "simplexml/simplexml": "^1.0",
+        "sabre/xml": "2.2.3",
+        "symfony/dom-crawler": "4.4.18",
+
+        "_comment_db": "=== DATABASE VULNERABILITIES ===",
+
+        "doctrine/orm": "2.7.5",
+        "doctrine/dbal": "2.12.1",
+        "propel/propel": "2.0.0-alpha10",
+        "illuminate/database": "7.30.4",
+
+        "_comment_auth": "=== AUTHENTICATION ===",
+
+        "firebase/php-jwt": "5.2.0",
+        "lcobucci/jwt": "3.3.3",
+        "defuse/php-encryption": "2.2.1",
+        "paragonie/random_compat": "2.0.18",
+
+        "_comment_http": "=== HTTP/NETWORKING ===",
+
+        "guzzlehttp/guzzle": "6.5.5",
+        "symfony/http-client": "4.4.18",
+        "php-http/curl-client": "2.1.0",
+
+        "_comment_templating": "=== TEMPLATING ===",
+
+        "blade/blade": "1.2.0",
+        "mustache/mustache": "2.13.0",
+        "latte/latte": "2.9.2",
+
+        "_comment_file": "=== FILE HANDLING ===",
+
+        "league/flysystem-aws-s3-v3": "1.0.29",
+        "intervention/image": "2.5.1",
+        "maennchen/zipstream-php": "2.1.0",
+
+        "_comment_cache": "=== CACHING ===",
+
+        "doctrine/cache": "1.10.2",
+        "symfony/cache": "4.4.18",
+        "predis/predis": "1.1.6",
+
+        "_comment_logging": "=== LOGGING ===",
+
+        "monolog/monolog": "1.25.5",
+        "katzgrau/klogger": "1.2.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "8.5.13",
+        "mockery/mockery": "1.4.2",
+        "fzaninotto/faker": "1.9.2",
+        "squizlabs/php_codesniffer": "3.5.8",
+        "phpstan/phpstan": "0.12.64",
+        "vimeo/psalm": "4.3.2",
+        "roave/security-advisories": "dev-master"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "extra": {
+        "laravel": {
+            "dont-discover": []
+        }
+    },
+    "scripts": {
+        "post-autoload-dump": [
+            "@php artisan package:discover --ansi"
+        ],
+        "test": "phpunit",
+        "cs-check": "phpcs",
+        "cs-fix": "phpcbf"
+    }
+}

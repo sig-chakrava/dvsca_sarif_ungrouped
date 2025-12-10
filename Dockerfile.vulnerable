@@ -1,0 +1,85 @@
+# Damn Vulnerable SCA - Main Dockerfile
+# Contains deliberately vulnerable base images and packages for SCA testing
+# DO NOT USE IN PRODUCTION!
+
+# ============================================
+# STAGE 1: Build with vulnerable Node.js
+# ============================================
+FROM node:14.17.0-alpine as node-build
+# node:14.17.0 has multiple CVEs including OpenSSL vulnerabilities
+
+WORKDIR /app
+COPY package*.json ./
+RUN npm install --legacy-peer-deps
+COPY . .
+
+# ============================================
+# STAGE 2: Build with vulnerable Python
+# ============================================
+FROM python:3.8.5-slim as python-build
+# python:3.8.5 has known vulnerabilities
+
+WORKDIR /app
+COPY python-app/requirements.txt ./
+RUN pip install --no-cache-dir -r requirements.txt
+COPY python-app/ ./
+
+# ============================================
+# STAGE 3: Build with vulnerable Java
+# ============================================
+FROM maven:3.6.3-jdk-8 as java-build
+# maven:3.6.3-jdk-8 uses older JDK with vulnerabilities
+
+WORKDIR /app
+COPY backend/pom.xml ./
+RUN mvn dependency:go-offline
+COPY backend/ ./
+RUN mvn package -DskipTests
+
+# ============================================
+# FINAL: Multi-stage vulnerable runtime
+# ============================================
+FROM ubuntu:18.04
+# Ubuntu 18.04 has many outdated packages with known CVEs
+
+# Install vulnerable system packages
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    # CVE-2021-3449, CVE-2021-3450 - OpenSSL vulnerabilities
+    openssl=1.1.1-1ubuntu2.1~18.04.6 \
+    libssl1.1=1.1.1-1ubuntu2.1~18.04.6 \
+    # CVE-2021-44228 style - Log4j in system
+    openjdk-8-jre-headless \
+    # CVE-2019-14697 - musl libc (if available)
+    # Older curl with vulnerabilities
+    curl \
+    # Older wget
+    wget \
+    # Older git
+    git \
+    # Python 3 from OS packages
+    python3 \
+    python3-pip \
+    # Node.js from OS packages (old)
+    nodejs \
+    npm \
+    && rm -rf /var/lib/apt/lists/*
+
+# Set up application
+WORKDIR /app
+
+# Copy vulnerable applications
+COPY --from=node-build /app/node_modules ./node_modules
+COPY --from=node-build /app/*.js ./
+COPY --from=python-build /app ./python-app
+COPY --from=java-build /app/target/*.jar ./backend.jar
+
+# Environment with security issues
+ENV NODE_ENV=development
+ENV DEBUG=*
+ENV PYTHONDONTWRITEBYTECODE=1
+
+# Expose ports
+EXPOSE 3000 8080 5000
+
+# Run vulnerable application
+CMD ["node", "index.js"]

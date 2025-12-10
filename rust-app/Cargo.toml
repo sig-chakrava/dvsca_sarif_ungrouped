@@ -1,0 +1,177 @@
+[package]
+name = "damn-vulnerable-sca-rust"
+version = "2.0.0"
+edition = "2021"
+authors = ["SCAGoat Team"]
+description = "Damn Vulnerable SCA - Rust Dependencies for SCA Testing"
+license = "MIT"
+repository = "https://github.com/harekrishnarai/Damn-vulnerable-sca"
+
+# DO NOT USE IN PRODUCTION - Contains deliberately vulnerable dependencies
+
+[dependencies]
+# ============================================
+# CRITICAL VULNERABILITIES
+# ============================================
+
+# RUSTSEC-2021-0124 - Memory safety issue
+chrono = "0.4.19"
+
+# RUSTSEC-2020-0071 - Time formatting issue
+time = "0.2.26"
+
+# RUSTSEC-2021-0078 - Buffer overflow
+smallvec = "1.6.0"
+
+# RUSTSEC-2020-0036 - Memory corruption
+failure = "0.1.8"
+
+# RUSTSEC-2021-0119 - Data race (see tokio below with features)
+
+# ============================================
+# HIGH SEVERITY VULNERABILITIES
+# ============================================
+
+# RUSTSEC-2020-0159 - Soundness issue
+generic-array = "0.14.4"
+
+# RUSTSEC-2021-0020 - Memory unsafety
+hyper = "0.14.4"
+
+# RUSTSEC-2022-0006 - Thread safety issue
+thread_local = "1.1.3"
+
+# RUSTSEC-2020-0146 - Unsound transmute
+arc-swap = "1.2.0"
+
+# RUSTSEC-2021-0127 - Memory safety
+serde_cbor = "0.11.1"
+
+# ============================================
+# WEB FRAMEWORKS
+# ============================================
+
+# Actix web framework
+actix-web = "3.3.2"
+actix-rt = "2.1.0"
+actix-http = "2.2.1"
+
+# Rocket framework
+rocket = "0.4.10"
+
+# Axum
+axum = "0.4.8"
+
+# Warp
+warp = "0.3.1"
+
+# ============================================
+# SERIALIZATION
+# ============================================
+
+# Serde ecosystem
+serde = { version = "1.0.123", features = ["derive"] }
+serde_json = "1.0.64"
+serde_yaml = "0.8.17"
+toml = "0.5.8"
+bincode = "1.3.2"
+ron = "0.6.4"
+
+# ============================================
+# CRYPTOGRAPHY
+# ============================================
+
+# Older versions with potential issues
+ring = "0.16.19"
+rustls = "0.19.0"
+rust-crypto = "0.2.36"
+openssl = "0.10.32"
+sodiumoxide = "0.2.6"
+
+# ============================================
+# DATABASE
+# ============================================
+
+# Diesel ORM
+diesel = { version = "1.4.6", features = ["postgres", "mysql", "sqlite"] }
+
+# SQLx
+sqlx = { version = "0.5.1", features = ["runtime-tokio-rustls", "postgres", "mysql", "sqlite"] }
+
+# Redis
+redis = "0.20.0"
+
+# MongoDB
+mongodb = "2.0.0-beta.1"
+
+# ============================================
+# HTTP/NETWORKING
+# ============================================
+
+# Reqwest HTTP client
+reqwest = { version = "0.11.1", features = ["json", "cookies"] }
+
+# Surf
+surf = "2.2.0"
+
+# ============================================
+# ASYNC RUNTIME
+# ============================================
+
+# Tokio with older version
+tokio = { version = "1.4.0", features = ["full"] }
+
+# Async-std
+async-std = "1.9.0"
+
+# Futures
+futures = "0.3.13"
+
+# ============================================
+# PARSING/PROCESSING
+# ============================================
+
+# Regex with ReDoS potential in older versions
+regex = "1.4.3"
+
+# nom parser
+nom = "6.1.2"
+
+# pest parser
+pest = "2.1.3"
+
+# ============================================
+# LOGGING
+# ============================================
+
+log = "0.4.14"
+env_logger = "0.8.3"
+tracing = "0.1.25"
+tracing-subscriber = "0.2.16"
+
+# ============================================
+# XML PROCESSING
+# ============================================
+
+quick-xml = "0.22.0"
+xml-rs = "0.8.3"
+roxmltree = "0.14.0"
+
+# ============================================
+# COMPRESSION
+# ============================================
+
+flate2 = "1.0.20"
+zip = "0.5.11"
+tar = "0.4.33"
+brotli = "3.3.0"
+zstd = "0.7.0"
+
+[dev-dependencies]
+criterion = "0.3.4"
+proptest = "1.0.0"
+mockall = "0.9.1"
+
+[[bin]]
+name = "vuln-sca"
+path = "src/main.rs"

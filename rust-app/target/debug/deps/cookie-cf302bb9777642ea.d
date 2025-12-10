@@ -1,0 +1,11 @@
+/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/deps/libcookie-cf302bb9777642ea.rmeta: /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie-0.17.0/src/lib.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie-0.17.0/src/builder.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie-0.17.0/src/parse.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie-0.17.0/src/jar.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie-0.17.0/src/delta.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie-0.17.0/src/draft.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie-0.17.0/src/expiration.rs
+
+/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/deps/cookie-cf302bb9777642ea.d: /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie-0.17.0/src/lib.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie-0.17.0/src/builder.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie-0.17.0/src/parse.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie-0.17.0/src/jar.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie-0.17.0/src/delta.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie-0.17.0/src/draft.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie-0.17.0/src/expiration.rs
+
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie-0.17.0/src/lib.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie-0.17.0/src/builder.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie-0.17.0/src/parse.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie-0.17.0/src/jar.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie-0.17.0/src/delta.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie-0.17.0/src/draft.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cookie-0.17.0/src/expiration.rs:

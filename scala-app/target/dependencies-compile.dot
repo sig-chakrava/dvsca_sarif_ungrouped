@@ -1,0 +1,62 @@
+digraph "dependency-graph" {
+    graph[rankdir="LR"; splines=polyline]
+    edge [
+        arrowtail="none"
+    ]
+    "com.fasterxml.jackson.core:jackson-annotations:2.9.10"[shape=box label=<com.fasterxml.jackson.core<BR/><B>jackson-annotations</B><BR/>2.9.10> style="" penwidth="5" color="#638ACF"]
+    "com.fasterxml.jackson.core:jackson-core:2.9.10"[shape=box label=<com.fasterxml.jackson.core<BR/><B>jackson-core</B><BR/>2.9.10> style="" penwidth="5" color="#638ACF"]
+    "com.fasterxml.jackson.core:jackson-databind:2.9.10"[shape=box label=<com.fasterxml.jackson.core<BR/><B>jackson-databind</B><BR/>2.9.10> style="" penwidth="5" color="#638ACF"]
+    "com.fasterxml.jackson.module:jackson-module-paranamer:2.9.10"[shape=box label=<com.fasterxml.jackson.module<BR/><B>jackson-module-paranamer</B><BR/>2.9.10> style="" penwidth="5" color="#36C8A2"]
+    "com.fasterxml.jackson.module:jackson-module-scala_2.13:2.9.10"[shape=box label=<com.fasterxml.jackson.module<BR/><B>jackson-module-scala_2.13</B><BR/>2.9.10> style="" penwidth="5" color="#36C8A2"]
+    "com.google.protobuf:protobuf-java:3.6.1"[shape=box label=<com.google.protobuf<BR/><B>protobuf-java</B><BR/>3.6.1> style="" penwidth="5" color="#2F452D"]
+    "com.h2database:h2:1.4.200"[shape=box label=<com.h2database<BR/><B>h2</B><BR/>1.4.200> style="" penwidth="5" color="#2805BD"]
+    "com.scagoat:damn-vulnerable-sca-scala_2.13:2.0.0"[shape=box label=<com.scagoat<BR/><B>damn-vulnerable-sca-scala_2.13</B><BR/>2.0.0> style="" penwidth="5" color="#B24338"]
+    "com.thoughtworks.paranamer:paranamer:2.8"[shape=box label=<com.thoughtworks.paranamer<BR/><B>paranamer</B><BR/>2.8> style="" penwidth="5" color="#54C5BA"]
+    "com.thoughtworks.xstream:xstream:1.4.13"[shape=box label=<com.thoughtworks.xstream<BR/><B>xstream</B><BR/>1.4.13> style="" penwidth="5" color="#A60A56"]
+    "commons-codec:commons-codec:1.11"[shape=box label=<commons-codec<BR/><B>commons-codec</B><BR/>1.11> style="" penwidth="5" color="#9198D8"]
+    "commons-collections:commons-collections:3.2.1"[shape=box label=<commons-collections<BR/><B>commons-collections</B><BR/>3.2.1> style="" penwidth="5" color="#899D2B"]
+    "commons-logging:commons-logging:1.2"[shape=box label=<commons-logging<BR/><B>commons-logging</B><BR/>1.2> style="" penwidth="5" color="#CC516D"]
+    "mysql:mysql-connector-java:8.0.16"[shape=box label=<mysql<BR/><B>mysql-connector-java</B><BR/>8.0.16> style="" penwidth="5" color="#32AC91"]
+    "org.apache.commons:commons-lang3:3.11"[shape=box label=<org.apache.commons<BR/><B>commons-lang3</B><BR/>3.11> style="" penwidth="5" color="#102A83"]
+    "org.apache.commons:commons-text:1.9"[shape=box label=<org.apache.commons<BR/><B>commons-text</B><BR/>1.9> style="" penwidth="5" color="#102A83"]
+    "org.apache.httpcomponents:httpclient:4.5.12"[shape=box label=<org.apache.httpcomponents<BR/><B>httpclient</B><BR/>4.5.12> style="" penwidth="5" color="#9FBDA2"]
+    "org.apache.httpcomponents:httpcore:4.4.13"[shape=box label=<org.apache.httpcomponents<BR/><B>httpcore</B><BR/>4.4.13> style="" penwidth="5" color="#9FBDA2"]
+    "org.apache.logging.log4j:log4j-api:2.14.1"[shape=box label=<org.apache.logging.log4j<BR/><B>log4j-api</B><BR/>2.14.1> style="" penwidth="5" color="#7882BF"]
+    "org.apache.logging.log4j:log4j-core:2.14.1"[shape=box label=<org.apache.logging.log4j<BR/><B>log4j-core</B><BR/>2.14.1> style="" penwidth="5" color="#7882BF"]
+    "org.bouncycastle:bcprov-jdk15on:1.66"[shape=box label=<org.bouncycastle<BR/><B>bcprov-jdk15on</B><BR/>1.66> style="" penwidth="5" color="#3B1254"]
+    "org.checkerframework:checker-qual:3.5.0"[shape=box label=<org.checkerframework<BR/><B>checker-qual</B><BR/>3.5.0> style="" penwidth="5" color="#A54EA1"]
+    "org.postgresql:postgresql:42.2.18"[shape=box label=<org.postgresql<BR/><B>postgresql</B><BR/>42.2.18> style="" penwidth="5" color="#86C98E"]
+    "org.yaml:snakeyaml:1.30"[shape=box label=<org.yaml<BR/><B>snakeyaml</B><BR/>1.30> style="" penwidth="5" color="#9AA165"]
+    "xmlpull:xmlpull:1.1.3.1"[shape=box label=<xmlpull<BR/><B>xmlpull</B><BR/>1.1.3.1> style="" penwidth="5" color="#108AC6"]
+    "xpp3:xpp3_min:1.1.4c"[shape=box label=<xpp3<BR/><B>xpp3_min</B><BR/>1.1.4c> style="" penwidth="5" color="#3237A8"]
+    "com.fasterxml.jackson.core:jackson-databind:2.9.10" -> "com.fasterxml.jackson.core:jackson-annotations:2.9.10"
+    "com.fasterxml.jackson.core:jackson-databind:2.9.10" -> "com.fasterxml.jackson.core:jackson-core:2.9.10"
+    "com.fasterxml.jackson.module:jackson-module-paranamer:2.9.10" -> "com.fasterxml.jackson.core:jackson-databind:2.9.10"
+    "com.fasterxml.jackson.module:jackson-module-paranamer:2.9.10" -> "com.thoughtworks.paranamer:paranamer:2.8"
+    "com.fasterxml.jackson.module:jackson-module-scala_2.13:2.9.10" -> "com.fasterxml.jackson.core:jackson-annotations:2.9.10"
+    "com.fasterxml.jackson.module:jackson-module-scala_2.13:2.9.10" -> "com.fasterxml.jackson.core:jackson-core:2.9.10"
+    "com.fasterxml.jackson.module:jackson-module-scala_2.13:2.9.10" -> "com.fasterxml.jackson.core:jackson-databind:2.9.10"
+    "com.fasterxml.jackson.module:jackson-module-scala_2.13:2.9.10" -> "com.fasterxml.jackson.module:jackson-module-paranamer:2.9.10"
+    "com.scagoat:damn-vulnerable-sca-scala_2.13:2.0.0" -> "com.fasterxml.jackson.core:jackson-databind:2.9.10"
+    "com.scagoat:damn-vulnerable-sca-scala_2.13:2.0.0" -> "com.fasterxml.jackson.module:jackson-module-scala_2.13:2.9.10"
+    "com.scagoat:damn-vulnerable-sca-scala_2.13:2.0.0" -> "com.h2database:h2:1.4.200"
+    "com.scagoat:damn-vulnerable-sca-scala_2.13:2.0.0" -> "com.thoughtworks.xstream:xstream:1.4.13"
+    "com.scagoat:damn-vulnerable-sca-scala_2.13:2.0.0" -> "commons-collections:commons-collections:3.2.1"
+    "com.scagoat:damn-vulnerable-sca-scala_2.13:2.0.0" -> "mysql:mysql-connector-java:8.0.16"
+    "com.scagoat:damn-vulnerable-sca-scala_2.13:2.0.0" -> "org.apache.commons:commons-text:1.9"
+    "com.scagoat:damn-vulnerable-sca-scala_2.13:2.0.0" -> "org.apache.httpcomponents:httpclient:4.5.12"
+    "com.scagoat:damn-vulnerable-sca-scala_2.13:2.0.0" -> "org.apache.logging.log4j:log4j-api:2.14.1"
+    "com.scagoat:damn-vulnerable-sca-scala_2.13:2.0.0" -> "org.apache.logging.log4j:log4j-core:2.14.1"
+    "com.scagoat:damn-vulnerable-sca-scala_2.13:2.0.0" -> "org.bouncycastle:bcprov-jdk15on:1.66"
+    "com.scagoat:damn-vulnerable-sca-scala_2.13:2.0.0" -> "org.postgresql:postgresql:42.2.18"
+    "com.scagoat:damn-vulnerable-sca-scala_2.13:2.0.0" -> "org.yaml:snakeyaml:1.30"
+    "com.thoughtworks.xstream:xstream:1.4.13" -> "xmlpull:xmlpull:1.1.3.1"
+    "com.thoughtworks.xstream:xstream:1.4.13" -> "xpp3:xpp3_min:1.1.4c"
+    "mysql:mysql-connector-java:8.0.16" -> "com.google.protobuf:protobuf-java:3.6.1"
+    "org.apache.commons:commons-text:1.9" -> "org.apache.commons:commons-lang3:3.11"
+    "org.apache.httpcomponents:httpclient:4.5.12" -> "commons-codec:commons-codec:1.11"
+    "org.apache.httpcomponents:httpclient:4.5.12" -> "commons-logging:commons-logging:1.2"
+    "org.apache.httpcomponents:httpclient:4.5.12" -> "org.apache.httpcomponents:httpcore:4.4.13"
+    "org.apache.logging.log4j:log4j-core:2.14.1" -> "org.apache.logging.log4j:log4j-api:2.14.1"
+    "org.postgresql:postgresql:42.2.18" -> "org.checkerframework:checker-qual:3.5.0"
+}

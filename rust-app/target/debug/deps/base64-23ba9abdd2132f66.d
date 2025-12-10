@@ -1,0 +1,11 @@
+/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/deps/libbase64-23ba9abdd2132f66.rmeta: /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.9.3/src/lib.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.9.3/src/chunked_encoder.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.9.3/src/display.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.9.3/src/line_wrap.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.9.3/src/tables.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.9.3/src/encode.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.9.3/src/decode.rs
+
+/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/deps/base64-23ba9abdd2132f66.d: /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.9.3/src/lib.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.9.3/src/chunked_encoder.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.9.3/src/display.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.9.3/src/line_wrap.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.9.3/src/tables.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.9.3/src/encode.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.9.3/src/decode.rs
+
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.9.3/src/lib.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.9.3/src/chunked_encoder.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.9.3/src/display.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.9.3/src/line_wrap.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.9.3/src/tables.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.9.3/src/encode.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.9.3/src/decode.rs:

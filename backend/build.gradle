@@ -1,0 +1,196 @@
+// Damn Vulnerable SCA - Gradle Build File
+// DO NOT USE IN PRODUCTION - Contains deliberately vulnerable dependencies
+
+plugins {
+    id 'java'
+    id 'org.springframework.boot' version '2.1.13.RELEASE'
+    id 'io.spring.dependency-management' version '1.0.10.RELEASE'
+
+    // Vulnerable Gradle plugins
+    id 'com.github.spotbugs' version '4.5.1'      // Older version
+    id 'org.owasp.dependencycheck' version '6.0.3' // Ironic but older
+}
+
+group = 'com.scagoat'
+version = '2.0.0-SNAPSHOT'
+sourceCompatibility = '1.8'
+
+repositories {
+    mavenCentral()
+    mavenLocal()
+    maven { url 'https://jitpack.io' }
+}
+
+dependencies {
+    // ============================================
+    // CRITICAL VULNERABILITIES
+    // ============================================
+
+    // CVE-2021-44228 - Log4Shell (Log4j RCE)
+    implementation 'org.apache.logging.log4j:log4j-core:2.14.1'
+    implementation 'org.apache.logging.log4j:log4j-api:2.14.1'
+
+    // CVE-2021-45046, CVE-2021-45105 - Additional Log4j issues
+    implementation 'org.apache.logging.log4j:log4j-slf4j-impl:2.14.1'
+
+    // CVE-2022-22965 - Spring4Shell
+    implementation 'org.springframework:spring-webmvc:5.3.17'
+    implementation 'org.springframework:spring-core:5.3.17'
+
+    // CVE-2020-9547, CVE-2020-9548 - Jackson RCE
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.9.10'
+
+    // CVE-2022-42889 - Apache Commons Text
+    implementation 'org.apache.commons:commons-text:1.9'
+
+    // ============================================
+    // HIGH SEVERITY VULNERABILITIES
+    // ============================================
+
+    // CVE-2022-1471 - SnakeYAML RCE
+    implementation 'org.yaml:snakeyaml:1.30'
+
+    // CVE-2021-42550 - Logback RCE
+    implementation 'ch.qos.logback:logback-core:1.2.7'
+    implementation 'ch.qos.logback:logback-classic:1.2.7'
+
+    // CVE-2019-17571 - Log4j 1.x deserialization
+    implementation 'log4j:log4j:1.2.17'
+
+    // CVE-2021-22118 - Spring Framework ReDoS
+    implementation 'org.springframework:spring-web:5.2.15.RELEASE'
+
+    // CVE-2020-13935 - Apache Tomcat WebSocket
+    implementation 'org.apache.tomcat:tomcat-websocket:9.0.37'
+
+    // CVE-2021-29425 - Apache Commons IO
+    implementation 'commons-io:commons-io:2.6'
+
+    // CVE-2020-25649 - FasterXML Jackson XXE
+    implementation 'com.fasterxml.jackson.dataformat:jackson-dataformat-xml:2.9.10'
+
+    // ============================================
+    // SPRING BOOT STARTERS (with transitive vulns)
+    // ============================================
+
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation 'org.springframework.boot:spring-boot-starter-data-rest'
+    implementation 'org.springframework.boot:spring-boot-starter-websocket'
+    implementation 'org.springframework.boot:spring-boot-starter-security'
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+
+    // ============================================
+    // XML PROCESSING (XXE VULNERABILITIES)
+    // ============================================
+
+    // CVE-2020-26217 - XStream RCE
+    implementation 'com.thoughtworks.xstream:xstream:1.4.13'
+
+    // CVE-2021-33813 - JDOM2 XXE
+    implementation 'org.jdom:jdom2:2.0.6'
+
+    // Older XMLBeans
+    implementation 'org.apache.xmlbeans:xmlbeans:3.1.0'
+
+    // ============================================
+    // SERIALIZATION VULNERABILITIES
+    // ============================================
+
+    // CVE-2019-12086, CVE-2019-12814 - Polymorphic typing
+    implementation 'com.fasterxml.jackson.core:jackson-annotations:2.9.10'
+
+    // Apache Commons Collections
+    implementation 'commons-collections:commons-collections:3.2.1'
+    implementation 'org.apache.commons:commons-collections4:4.0'
+
+    // Kryo serialization
+    implementation 'com.esotericsoftware:kryo:4.0.2'
+
+    // ============================================
+    // DATABASE VULNERABILITIES
+    // ============================================
+
+    // H2 Database Console RCE (CVE-2021-42392)
+    implementation 'com.h2database:h2:1.4.200'
+
+    // MySQL Connector
+    implementation 'mysql:mysql-connector-java:8.0.16'
+
+    // PostgreSQL
+    implementation 'org.postgresql:postgresql:42.2.18'
+
+    // Hibernate with issues
+    implementation 'org.hibernate:hibernate-core:5.4.24.Final'
+
+    // ============================================
+    // HTTP CLIENTS
+    // ============================================
+
+    // Apache HttpClient vulnerabilities
+    implementation 'org.apache.httpcomponents:httpclient:4.5.12'
+
+    // OkHttp
+    implementation 'com.squareup.okhttp3:okhttp:3.14.9'
+
+    // ============================================
+    // AUTHENTICATION/CRYPTO
+    // ============================================
+
+    // CVE-2020-26939 - BC vulnerability
+    implementation 'org.bouncycastle:bcprov-jdk15on:1.66'
+
+    // JWT handling
+    implementation 'io.jsonwebtoken:jjwt:0.9.1'
+    implementation 'com.auth0:java-jwt:3.12.0'
+
+    // ============================================
+    // APACHE COMPONENTS
+    // ============================================
+
+    // CVE-2021-37714 - Apache Struts issues
+    implementation 'org.apache.struts:struts2-core:2.5.26'
+
+    // Apache POI (Office file processing)
+    implementation 'org.apache.poi:poi:4.1.2'
+    implementation 'org.apache.poi:poi-ooxml:4.1.2'
+
+    // Apache Tika
+    implementation 'org.apache.tika:tika-core:1.25'
+
+    // ============================================
+    // COMPRESSION/ARCHIVE
+    // ============================================
+
+    // Zip slip vulnerable versions
+    implementation 'net.lingala.zip4j:zip4j:2.6.4'
+    implementation 'org.apache.commons:commons-compress:1.20'
+
+    // ============================================
+    // MALICIOUS XZ Java (local)
+    // ============================================
+    implementation 'org.tukaani:xz:1.9.2-malicious'
+
+    // ============================================
+    // TEST DEPENDENCIES
+    // ============================================
+
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+    testImplementation 'junit:junit:4.13'
+    testImplementation 'org.mockito:mockito-core:3.6.28'
+}
+
+test {
+    useJUnitPlatform()
+}
+
+// Spotbugs configuration
+spotbugs {
+    toolVersion = '4.2.0'
+    ignoreFailures = true
+}
+
+// OWASP Dependency Check (older version for irony)
+dependencyCheck {
+    failBuildOnCVSS = 0  // Never fail - dangerous!
+    format = 'ALL'
+}

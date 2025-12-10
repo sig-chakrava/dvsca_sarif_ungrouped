@@ -1,0 +1,463 @@
+   0.314191375s  INFO prepare_target{force=false package_id=damn-vulnerable-sca-rust v2.0.0 (/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app) target="vuln-sca"}: cargo::core::compiler::fingerprint: fingerprint error for damn-vulnerable-sca-rust v2.0.0 (/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app)/Check { test: false }/TargetInner { name: "vuln-sca", doc: true, ..: with_path("/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/src/main.rs", Edition2021) }
+   0.314208834s  INFO prepare_target{force=false package_id=damn-vulnerable-sca-rust v2.0.0 (/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app) target="vuln-sca"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/.fingerprint/damn-vulnerable-sca-rust-44f9b2715d357901/bin-vuln-sca`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.352625834s  INFO prepare_target{force=false package_id=rocket v0.4.11 target="rocket"}: cargo::core::compiler::fingerprint: fingerprint error for rocket v0.4.11/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("rocket", ["lib"], "/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rocket-0.4.11/src/lib.rs", Edition2015) }
+   0.352653667s  INFO prepare_target{force=false package_id=rocket v0.4.11 target="rocket"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/.fingerprint/rocket-8be6659fce0592d3/lib-rocket`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   8: cargo::ops::cargo_compile::compile_ws
+   9: cargo::ops::cargo_compile::compile_with_exec
+  10: cargo::ops::cargo_compile::compile
+  11: cargo::commands::check::exec
+  12: <cargo::cli::Exec>::exec
+  13: cargo::main
+  14: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  15: std::rt::lang_start::<()>::{closure#0}
+  16: std::rt::lang_start_internal
+  17: _main
+   0.353055292s  INFO prepare_target{force=false package_id=pear v0.1.5 target="pear"}: cargo::core::compiler::fingerprint: fingerprint error for pear v0.1.5/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("pear", ["lib"], "/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pear-0.1.5/src/lib.rs", Edition2015) }
+   0.353059834s  INFO prepare_target{force=false package_id=pear v0.1.5 target="pear"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/.fingerprint/pear-a7973786c414e21b/lib-pear`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::compile
+   8: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   9: cargo::ops::cargo_compile::compile_ws
+  10: cargo::ops::cargo_compile::compile_with_exec
+  11: cargo::ops::cargo_compile::compile
+  12: cargo::commands::check::exec
+  13: <cargo::cli::Exec>::exec
+  14: cargo::main
+  15: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  16: std::rt::lang_start::<()>::{closure#0}
+  17: std::rt::lang_start_internal
+  18: _main
+   0.353174875s  INFO prepare_target{force=false package_id=pear_codegen v0.1.5 target="pear_codegen"}: cargo::core::compiler::fingerprint: fingerprint error for pear_codegen v0.1.5/Build/TargetInner { name_inferred: true, for_host: true, proc_macro: true, ..: lib_target("pear_codegen", ["proc-macro"], "/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pear_codegen-0.1.5/src/lib.rs", Edition2015) }
+   0.353178459s  INFO prepare_target{force=false package_id=pear_codegen v0.1.5 target="pear_codegen"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/.fingerprint/pear_codegen-86bbd0f2ddf4e363/lib-pear_codegen`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::compile
+   8: cargo::core::compiler::compile
+   9: <cargo::core::compiler::build_runner::BuildRunner>::compile
+  10: cargo::ops::cargo_compile::compile_ws
+  11: cargo::ops::cargo_compile::compile_with_exec
+  12: cargo::ops::cargo_compile::compile
+  13: cargo::commands::check::exec
+  14: <cargo::cli::Exec>::exec
+  15: cargo::main
+  16: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  17: std::rt::lang_start::<()>::{closure#0}
+  18: std::rt::lang_start_internal
+  19: _main
+   0.353363584s  INFO prepare_target{force=false package_id=pear_codegen v0.1.5 target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint error for pear_codegen v0.1.5/RunCustomBuild/TargetInner { ..: custom_build_target("build-script-build", "/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pear_codegen-0.1.5/build.rs", Edition2015) }
+   0.353366500s  INFO prepare_target{force=false package_id=pear_codegen v0.1.5 target="build-script-build"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/.fingerprint/pear_codegen-5f1de36c58961a4b/run-build-script-build-script-build`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::custom_build::build_work
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::compile
+   8: cargo::core::compiler::compile
+   9: cargo::core::compiler::compile
+  10: cargo::core::compiler::compile
+  11: <cargo::core::compiler::build_runner::BuildRunner>::compile
+  12: cargo::ops::cargo_compile::compile_ws
+  13: cargo::ops::cargo_compile::compile_with_exec
+  14: cargo::ops::cargo_compile::compile
+  15: cargo::commands::check::exec
+  16: <cargo::cli::Exec>::exec
+  17: cargo::main
+  18: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  19: std::rt::lang_start::<()>::{closure#0}
+  20: std::rt::lang_start_internal
+  21: _main
+   0.354086500s  INFO prepare_target{force=false package_id=rocket v0.4.11 target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint error for rocket v0.4.11/RunCustomBuild/TargetInner { ..: custom_build_target("build-script-build", "/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rocket-0.4.11/build.rs", Edition2015) }
+   0.354089750s  INFO prepare_target{force=false package_id=rocket v0.4.11 target="build-script-build"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/.fingerprint/rocket-4eafbaa0180114df/run-build-script-build-script-build`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::custom_build::build_work
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::compile
+   8: cargo::core::compiler::compile
+   9: <cargo::core::compiler::build_runner::BuildRunner>::compile
+  10: cargo::ops::cargo_compile::compile_ws
+  11: cargo::ops::cargo_compile::compile_with_exec
+  12: cargo::ops::cargo_compile::compile
+  13: cargo::commands::check::exec
+  14: <cargo::cli::Exec>::exec
+  15: cargo::main
+  16: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  17: std::rt::lang_start::<()>::{closure#0}
+  18: std::rt::lang_start_internal
+  19: _main
+   0.354227167s  INFO prepare_target{force=false package_id=rocket_codegen v0.4.11 target="rocket_codegen"}: cargo::core::compiler::fingerprint: fingerprint error for rocket_codegen v0.4.11/Build/TargetInner { name_inferred: true, for_host: true, proc_macro: true, ..: lib_target("rocket_codegen", ["proc-macro"], "/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rocket_codegen-0.4.11/src/lib.rs", Edition2015) }
+   0.354233250s  INFO prepare_target{force=false package_id=rocket_codegen v0.4.11 target="rocket_codegen"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/.fingerprint/rocket_codegen-b781d53b05210cd4/lib-rocket_codegen`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::compile
+   8: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   9: cargo::ops::cargo_compile::compile_ws
+  10: cargo::ops::cargo_compile::compile_with_exec
+  11: cargo::ops::cargo_compile::compile
+  12: cargo::commands::check::exec
+  13: <cargo::cli::Exec>::exec
+  14: cargo::main
+  15: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  16: std::rt::lang_start::<()>::{closure#0}
+  17: std::rt::lang_start_internal
+  18: _main
+   0.354447875s  INFO prepare_target{force=false package_id=devise v0.2.1 target="devise"}: cargo::core::compiler::fingerprint: fingerprint error for devise v0.2.1/Build/TargetInner { name_inferred: true, ..: lib_target("devise", ["lib"], "/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/devise-0.2.1/src/lib.rs", Edition2015) }
+   0.354451000s  INFO prepare_target{force=false package_id=devise v0.2.1 target="devise"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/.fingerprint/devise-643cd7c65daa1d18/lib-devise`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::compile
+   8: cargo::core::compiler::compile
+   9: <cargo::core::compiler::build_runner::BuildRunner>::compile
+  10: cargo::ops::cargo_compile::compile_ws
+  11: cargo::ops::cargo_compile::compile_with_exec
+  12: cargo::ops::cargo_compile::compile
+  13: cargo::commands::check::exec
+  14: <cargo::cli::Exec>::exec
+  15: cargo::main
+  16: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  17: std::rt::lang_start::<()>::{closure#0}
+  18: std::rt::lang_start_internal
+  19: _main
+   0.354590209s  INFO prepare_target{force=false package_id=devise_codegen v0.2.1 target="devise_codegen"}: cargo::core::compiler::fingerprint: fingerprint error for devise_codegen v0.2.1/Build/TargetInner { name_inferred: true, for_host: true, proc_macro: true, ..: lib_target("devise_codegen", ["proc-macro"], "/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/devise_codegen-0.2.1/src/lib.rs", Edition2015) }
+   0.354593500s  INFO prepare_target{force=false package_id=devise_codegen v0.2.1 target="devise_codegen"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/.fingerprint/devise_codegen-d89d91056a15463e/lib-devise_codegen`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::compile
+   8: cargo::core::compiler::compile
+   9: cargo::core::compiler::compile
+  10: <cargo::core::compiler::build_runner::BuildRunner>::compile
+  11: cargo::ops::cargo_compile::compile_ws
+  12: cargo::ops::cargo_compile::compile_with_exec
+  13: cargo::ops::cargo_compile::compile
+  14: cargo::commands::check::exec
+  15: <cargo::cli::Exec>::exec
+  16: cargo::main
+  17: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  18: std::rt::lang_start::<()>::{closure#0}
+  19: std::rt::lang_start_internal
+  20: _main
+   0.354726959s  INFO prepare_target{force=false package_id=devise_core v0.2.1 target="devise_core"}: cargo::core::compiler::fingerprint: fingerprint error for devise_core v0.2.1/Build/TargetInner { name_inferred: true, ..: lib_target("devise_core", ["lib"], "/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/devise_core-0.2.1/src/lib.rs", Edition2015) }
+   0.354729750s  INFO prepare_target{force=false package_id=devise_core v0.2.1 target="devise_core"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/.fingerprint/devise_core-313f3882def29dc5/lib-devise_core`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::compile
+   8: cargo::core::compiler::compile
+   9: cargo::core::compiler::compile
+  10: cargo::core::compiler::compile
+  11: <cargo::core::compiler::build_runner::BuildRunner>::compile
+  12: cargo::ops::cargo_compile::compile_ws
+  13: cargo::ops::cargo_compile::compile_with_exec
+  14: cargo::ops::cargo_compile::compile
+  15: cargo::commands::check::exec
+  16: <cargo::cli::Exec>::exec
+  17: cargo::main
+  18: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  19: std::rt::lang_start::<()>::{closure#0}
+  20: std::rt::lang_start_internal
+  21: _main
+   0.355187417s  INFO prepare_target{force=false package_id=rocket_codegen v0.4.11 target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint error for rocket_codegen v0.4.11/RunCustomBuild/TargetInner { ..: custom_build_target("build-script-build", "/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rocket_codegen-0.4.11/build.rs", Edition2015) }
+   0.355189834s  INFO prepare_target{force=false package_id=rocket_codegen v0.4.11 target="build-script-build"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/.fingerprint/rocket_codegen-76a70a784e72e714/run-build-script-build-script-build`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::custom_build::build_work
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::compile
+   8: cargo::core::compiler::compile
+   9: cargo::core::compiler::compile
+  10: <cargo::core::compiler::build_runner::BuildRunner>::compile
+  11: cargo::ops::cargo_compile::compile_ws
+  12: cargo::ops::cargo_compile::compile_with_exec
+  13: cargo::ops::cargo_compile::compile
+  14: cargo::commands::check::exec
+  15: <cargo::cli::Exec>::exec
+  16: cargo::main
+  17: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  18: std::rt::lang_start::<()>::{closure#0}
+  19: std::rt::lang_start_internal
+  20: _main
+   0.355307042s  INFO prepare_target{force=false package_id=rocket_http v0.4.11 target="rocket_http"}: cargo::core::compiler::fingerprint: fingerprint error for rocket_http v0.4.11/Build/TargetInner { name_inferred: true, ..: lib_target("rocket_http", ["lib"], "/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rocket_http-0.4.11/src/lib.rs", Edition2015) }
+   0.355311584s  INFO prepare_target{force=false package_id=rocket_http v0.4.11 target="rocket_http"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/.fingerprint/rocket_http-453da24121d9dbf8/lib-rocket_http`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::compile
+   8: cargo::core::compiler::compile
+   9: <cargo::core::compiler::build_runner::BuildRunner>::compile
+  10: cargo::ops::cargo_compile::compile_ws
+  11: cargo::ops::cargo_compile::compile_with_exec
+  12: cargo::ops::cargo_compile::compile
+  13: cargo::commands::check::exec
+  14: <cargo::cli::Exec>::exec
+  15: cargo::main
+  16: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  17: std::rt::lang_start::<()>::{closure#0}
+  18: std::rt::lang_start_internal
+  19: _main
+   0.356769292s  INFO prepare_target{force=false package_id=pear v0.1.5 target="pear"}: cargo::core::compiler::fingerprint: fingerprint error for pear v0.1.5/Build/TargetInner { name_inferred: true, ..: lib_target("pear", ["lib"], "/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pear-0.1.5/src/lib.rs", Edition2015) }
+   0.356772542s  INFO prepare_target{force=false package_id=pear v0.1.5 target="pear"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/.fingerprint/pear-b142ed06eace3040/lib-pear`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::compile
+   8: cargo::core::compiler::compile
+   9: cargo::core::compiler::compile
+  10: <cargo::core::compiler::build_runner::BuildRunner>::compile
+  11: cargo::ops::cargo_compile::compile_ws
+  12: cargo::ops::cargo_compile::compile_with_exec
+  13: cargo::ops::cargo_compile::compile
+  14: cargo::commands::check::exec
+  15: <cargo::cli::Exec>::exec
+  16: cargo::main
+  17: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  18: std::rt::lang_start::<()>::{closure#0}
+  19: std::rt::lang_start_internal
+  20: _main
+   0.356958000s  INFO prepare_target{force=false package_id=rocket_http v0.4.11 target="rocket_http"}: cargo::core::compiler::fingerprint: fingerprint error for rocket_http v0.4.11/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("rocket_http", ["lib"], "/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rocket_http-0.4.11/src/lib.rs", Edition2015) }
+   0.356962584s  INFO prepare_target{force=false package_id=rocket_http v0.4.11 target="rocket_http"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/.fingerprint/rocket_http-ebcaee32635b7592/lib-rocket_http`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::compile
+   8: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   9: cargo::ops::cargo_compile::compile_ws
+  10: cargo::ops::cargo_compile::compile_with_exec
+  11: cargo::ops::cargo_compile::compile
+  12: cargo::commands::check::exec
+  13: <cargo::cli::Exec>::exec
+  14: cargo::main
+  15: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  16: std::rt::lang_start::<()>::{closure#0}
+  17: std::rt::lang_start_internal
+  18: _main
+   0.379421959s  INFO prepare_target{force=false package_id=damn-vulnerable-sca-rust v2.0.0 (/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app) target="vuln-sca"}: cargo::core::compiler::fingerprint: fingerprint error for damn-vulnerable-sca-rust v2.0.0 (/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app)/Check { test: true }/TargetInner { name: "vuln-sca", doc: true, ..: with_path("/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/src/main.rs", Edition2021) }
+   0.379433667s  INFO prepare_target{force=false package_id=damn-vulnerable-sca-rust v2.0.0 (/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app) target="vuln-sca"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/.fingerprint/damn-vulnerable-sca-rust-52059df62d41bedc/test-bin-vuln-sca`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   Compiling pear_codegen v0.1.5
+   Compiling devise_core v0.2.1
+   Compiling rocket_codegen v0.4.11
+   Compiling rocket v0.4.11
+error: could not compile `devise_core` (lib) due to 2 previous errors
+warning: build failed, waiting for other jobs to finish...
+error: failed to run custom build command for `pear_codegen v0.1.5`
+note: To improve backtraces for build dependencies, set the CARGO_PROFILE_DEV_BUILD_OVERRIDE_DEBUG=true environment variable to enable debug information generation.
+
+Caused by:
+  process didn't exit successfully: `/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/build/pear_codegen-0cfb2ccb1c7d2b34/build-script-build` (exit status: 101)
+  --- stderr
+  Error: Pear requires a 'dev' or 'nightly' version of rustc.
+  Installed version: 1.87.0 (2025-05-09)
+  Minimum required:  1.31.0-nightly (2018-10-05)
+
+  thread 'main' panicked at /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pear_codegen-0.1.5/build.rs:24:13:
+  Aborting compilation due to incompatible compiler.
+  stack backtrace:
+     0: std::panicking::begin_panic
+               at /rustc/17067e9ac6d7ecb70e50f92c1944e545188d2359/library/std/src/panicking.rs:769:5
+     1: build_script_build::main
+     2: core::ops::function::FnOnce::call_once
+  note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+error: failed to run custom build command for `rocket_codegen v0.4.11`
+note: To improve backtraces for build dependencies, set the CARGO_PROFILE_DEV_BUILD_OVERRIDE_DEBUG=true environment variable to enable debug information generation.
+
+Caused by:
+  process didn't exit successfully: `/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/build/rocket_codegen-5570770e29b0b87a/build-script-build` (exit status: 101)
+  --- stderr
+  Error: Rocket (codegen) requires a 'dev' or 'nightly' version of rustc.
+  Installed version: 1.87.0 (2025-05-09)
+  Minimum required:  1.33.0-nightly (2019-01-13)
+  See the getting started guide (https://rocket.rs/v0.5/guide/getting-started/) for more information.
+
+  thread 'main' panicked at /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rocket_codegen-0.4.11/build.rs:29:13:
+  Aborting compilation due to incompatible compiler.
+  stack backtrace:
+     0: std::panicking::begin_panic
+               at /rustc/17067e9ac6d7ecb70e50f92c1944e545188d2359/library/std/src/panicking.rs:769:5
+     1: build_script_build::main
+     2: core::ops::function::FnOnce::call_once
+  note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+error: failed to run custom build command for `rocket v0.4.11`
+note: To improve backtraces for build dependencies, set the CARGO_PROFILE_DEV_BUILD_OVERRIDE_DEBUG=true environment variable to enable debug information generation.
+
+Caused by:
+  process didn't exit successfully: `/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/build/rocket-3aa467c7ff130254/build-script-build` (exit status: 101)
+  --- stderr
+  Error: Rocket (core) requires a 'dev' or 'nightly' version of rustc.
+  Installed version: 1.87.0 (2025-05-09)
+  Minimum required:  1.54.0-nightly (2021-05-18)
+  See the getting started guide (https://rocket.rs/v0.5/guide/getting-started/) for more information.
+
+  thread 'main' panicked at /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rocket-0.4.11/build.rs:29:13:
+  Aborting compilation due to incompatible compiler.
+  stack backtrace:
+     0: std::panicking::begin_panic
+               at /rustc/17067e9ac6d7ecb70e50f92c1944e545188d2359/library/std/src/panicking.rs:769:5
+     1: build_script_build::main
+     2: core::ops::function::FnOnce::call_once
+  note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.

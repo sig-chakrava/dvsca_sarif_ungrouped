@@ -1,0 +1,17 @@
+/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/deps/libcurl-44af12a1bfbb1735.rmeta: /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/lib.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/error.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/version.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/easy/mod.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/easy/form.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/easy/handle.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/easy/handler.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/easy/list.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/easy/windows.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/multi.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/panic.rs
+
+/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/deps/curl-44af12a1bfbb1735.d: /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/lib.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/error.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/version.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/easy/mod.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/easy/form.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/easy/handle.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/easy/handler.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/easy/list.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/easy/windows.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/multi.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/panic.rs
+
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/lib.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/error.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/version.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/easy/mod.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/easy/form.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/easy/handle.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/easy/handler.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/easy/list.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/easy/windows.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/multi.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curl-0.4.49/src/panic.rs:
+
+# env-dep:CARGO_PKG_VERSION=0.4.49

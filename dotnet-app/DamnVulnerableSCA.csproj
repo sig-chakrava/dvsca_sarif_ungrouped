@@ -1,0 +1,158 @@
+<!-- Damn Vulnerable SCA - .NET Dependencies for SCA Testing -->
+<!-- DO NOT USE IN PRODUCTION! -->
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net5.0</TargetFramework>
+    <RootNamespace>DamnVulnerableSCA</RootNamespace>
+    <AssemblyName>DamnVulnerableSCA</AssemblyName>
+    <Version>2.0.0</Version>
+    <Authors>SCAGoat Team</Authors>
+    <Description>SCA Vulnerability Testing Suite for .NET</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- ============================================ -->
+    <!-- CRITICAL VULNERABILITIES -->
+    <!-- ============================================ -->
+
+    <!-- CVE-2021-26701 - .NET Core RCE -->
+    <PackageReference Include="System.Text.Encodings.Web" Version="4.7.1" />
+
+    <!-- CVE-2020-1108 - DoS vulnerability -->
+    <PackageReference Include="System.Private.Uri" Version="4.3.0" />
+
+    <!-- CVE-2021-1721 - .NET Core DoS -->
+    <PackageReference Include="System.Security.Cryptography.Xml" Version="4.7.0" />
+
+    <!-- CVE-2022-21986 - ASP.NET Core DoS -->
+    <PackageReference Include="Microsoft.AspNetCore.Http" Version="2.2.2" />
+
+    <!-- CVE-2021-34485 - Information disclosure -->
+    <PackageReference Include="Microsoft.Extensions.FileSystemGlobbing" Version="3.1.0" />
+
+    <!-- ============================================ -->
+    <!-- HIGH SEVERITY VULNERABILITIES -->
+    <!-- ============================================ -->
+
+    <!-- CVE-2020-1045 - Information disclosure -->
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.Cookies" Version="2.2.0" />
+
+    <!-- CVE-2019-0564 - DoS -->
+    <PackageReference Include="Microsoft.AspNetCore.WebSockets" Version="2.2.1" />
+
+    <!-- CVE-2020-0602 - ASP.NET Core DoS -->
+    <PackageReference Include="Microsoft.AspNetCore.Http.Connections" Version="1.1.0" />
+
+    <!-- Newtonsoft.Json with known issues -->
+    <PackageReference Include="Newtonsoft.Json" Version="11.0.2" />
+
+    <!-- YAML processing -->
+    <PackageReference Include="YamlDotNet" Version="9.1.4" />
+
+    <!-- ============================================ -->
+    <!-- SERIALIZATION VULNERABILITIES -->
+    <!-- ============================================ -->
+
+    <!-- CVE-2020-9039 - Insecure deserialization -->
+    <PackageReference Include="fastJSON" Version="2.3.0" />
+
+    <!-- Binary formatters (dangerous) -->
+    <PackageReference Include="System.Runtime.Serialization.Formatters" Version="4.3.0" />
+
+    <!-- MessagePack -->
+    <PackageReference Include="MessagePack" Version="2.1.165" />
+
+    <!-- ============================================ -->
+    <!-- WEB FRAMEWORK COMPONENTS -->
+    <!-- ============================================ -->
+
+    <!-- Older MVC components -->
+    <PackageReference Include="Microsoft.AspNetCore.Mvc" Version="2.2.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Razor" Version="2.2.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.ViewFeatures" Version="2.2.0" />
+
+    <!-- SignalR -->
+    <PackageReference Include="Microsoft.AspNetCore.SignalR" Version="1.1.0" />
+
+    <!-- ============================================ -->
+    <!-- DATABASE -->
+    <!-- ============================================ -->
+
+    <!-- Entity Framework Core -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="3.1.10" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="3.1.10" />
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="3.1.4" />
+    <PackageReference Include="Pomelo.EntityFrameworkCore.MySql" Version="3.2.4" />
+
+    <!-- Dapper -->
+    <PackageReference Include="Dapper" Version="2.0.35" />
+
+    <!-- ============================================ -->
+    <!-- AUTHENTICATION/AUTHORIZATION -->
+    <!-- ============================================ -->
+
+    <!-- JWT handling -->
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="5.6.0" />
+    <PackageReference Include="Microsoft.IdentityModel.Tokens" Version="5.6.0" />
+
+    <!-- OAuth -->
+    <PackageReference Include="IdentityServer4" Version="4.1.1" />
+
+    <!-- ============================================ -->
+    <!-- XML PROCESSING (XXE POTENTIAL) -->
+    <!-- ============================================ -->
+
+    <PackageReference Include="System.Xml.XDocument" Version="4.3.0" />
+    <PackageReference Include="System.Xml.XmlDocument" Version="4.3.0" />
+
+    <!-- ============================================ -->
+    <!-- HTTP/NETWORKING -->
+    <!-- ============================================ -->
+
+    <PackageReference Include="RestSharp" Version="106.11.7" />
+    <PackageReference Include="Flurl.Http" Version="3.0.1" />
+
+    <!-- ============================================ -->
+    <!-- LOGGING -->
+    <!-- ============================================ -->
+
+    <PackageReference Include="Serilog" Version="2.10.0" />
+    <PackageReference Include="NLog" Version="4.7.7" />
+    <PackageReference Include="log4net" Version="2.0.12" />
+
+    <!-- ============================================ -->
+    <!-- IMAGE PROCESSING -->
+    <!-- ============================================ -->
+
+    <PackageReference Include="SixLabors.ImageSharp" Version="1.0.2" />
+    <PackageReference Include="SkiaSharp" Version="2.80.2" />
+
+    <!-- ============================================ -->
+    <!-- COMPRESSION -->
+    <!-- ============================================ -->
+
+    <PackageReference Include="SharpZipLib" Version="1.3.1" />
+    <PackageReference Include="DotNetZip" Version="1.15.0" />
+
+    <!-- ============================================ -->
+    <!-- CACHING -->
+    <!-- ============================================ -->
+
+    <PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="3.1.10" />
+    <PackageReference Include="StackExchange.Redis" Version="2.2.4" />
+
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(Configuration)' == 'Debug'">
+    <!-- Development dependencies -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="3.1.10">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Moq" Version="4.16.0" />
+    <PackageReference Include="xunit" Version="2.4.1" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.4.3" />
+  </ItemGroup>
+
+</Project>

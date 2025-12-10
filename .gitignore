@@ -1,0 +1,11 @@
+node_modules/
+.env
+npm-debug.log
+yarn-error.log
+test.md
+backend/target
+.vscode
+xz-java-malicious/target/
+.bridge/
+blackducksca.json
+2025-12-03-can-you-create-damn-vulnerable-sca-app-with-multip.txt

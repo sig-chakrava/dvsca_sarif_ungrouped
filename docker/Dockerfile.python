@@ -1,0 +1,59 @@
+# Damn Vulnerable SCA - Python Dockerfile
+# Contains deliberately vulnerable Python base image and packages
+# DO NOT USE IN PRODUCTION!
+
+# Vulnerable base images - choose one:
+# FROM python:3.6.9-alpine  # EOL Python version
+# FROM python:3.7.5-slim    # Multiple CVEs
+FROM python:3.8.5-buster
+# python:3.8.5 contains OpenSSL, pip, and other vulnerabilities
+
+LABEL maintainer="SCAGoat Team"
+LABEL description="Vulnerable Python application for SCA testing"
+LABEL warning="DO NOT USE IN PRODUCTION"
+
+# Install vulnerable system packages
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    # Vulnerable OpenSSL
+    libssl1.1 \
+    # Vulnerable libxml2 for XXE testing
+    libxml2 \
+    libxslt1.1 \
+    # Vulnerable image libraries
+    libjpeg62-turbo \
+    libpng16-16 \
+    libtiff5 \
+    # Vulnerable compression
+    zlib1g \
+    libbz2-1.0 \
+    # PostgreSQL client with potential issues
+    libpq5 \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+
+# Install vulnerable Python packages
+COPY python-app/requirements.txt ./
+RUN pip install --no-cache-dir --upgrade pip==20.3.3 && \
+    pip install --no-cache-dir -r requirements.txt
+
+# Alternative: Install from setup.py with vulnerable extras
+COPY python-app/setup.py ./
+COPY python-app/pyproject.toml ./
+RUN pip install -e ".[all]" || true
+
+# Copy application code
+COPY python-app/ ./
+
+# Vulnerable environment variables
+ENV PYTHONUNBUFFERED=1
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV DEBUG=True
+ENV SECRET_KEY=insecure-secret-key-for-testing
+ENV DATABASE_URL=postgresql://user:password@localhost/db
+
+# Expose Flask/Django port
+EXPOSE 5000 8000
+
+# Run with vulnerable configuration
+CMD ["python", "-m", "flask", "run", "--host=0.0.0.0"]

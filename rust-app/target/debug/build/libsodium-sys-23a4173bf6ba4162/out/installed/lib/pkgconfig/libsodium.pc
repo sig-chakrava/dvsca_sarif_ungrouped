@@ -1,0 +1,12 @@
+prefix=/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/build/libsodium-sys-23a4173bf6ba4162/out/installed
+exec_prefix=${prefix}
+libdir=/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/build/libsodium-sys-23a4173bf6ba4162/out/installed/lib
+includedir=${prefix}/include
+
+Name: libsodium
+Version: 1.0.18
+Description: A modern and easy-to-use crypto library
+
+Libs: -L${libdir} -lsodium
+Libs.private:  -pthread 
+Cflags: -I${includedir}

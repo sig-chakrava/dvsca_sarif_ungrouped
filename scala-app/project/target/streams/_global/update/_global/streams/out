@@ -1,0 +1,3 @@
+[debug] not up to date. inChanged = true, force = false
+[debug] Updating ProjectRef(uri("file:/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/scala-app/project/"), "scala-app-build")...
+[debug] Done updating ProjectRef(uri("file:/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/scala-app/project/"), "scala-app-build")

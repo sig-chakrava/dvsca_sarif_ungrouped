@@ -1,0 +1,10 @@
+/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/deps/libsqlformat-5875ad3c021d1ae9.rmeta: /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlformat-0.1.8/src/lib.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlformat-0.1.8/src/formatter.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlformat-0.1.8/src/indentation.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlformat-0.1.8/src/inline_block.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlformat-0.1.8/src/params.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlformat-0.1.8/src/tokenizer.rs
+
+/Users/chakrava/go/src/scan_projects/Damn-vulnerable-sca/rust-app/target/debug/deps/sqlformat-5875ad3c021d1ae9.d: /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlformat-0.1.8/src/lib.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlformat-0.1.8/src/formatter.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlformat-0.1.8/src/indentation.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlformat-0.1.8/src/inline_block.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlformat-0.1.8/src/params.rs /Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlformat-0.1.8/src/tokenizer.rs
+
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlformat-0.1.8/src/lib.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlformat-0.1.8/src/formatter.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlformat-0.1.8/src/indentation.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlformat-0.1.8/src/inline_block.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlformat-0.1.8/src/params.rs:
+/Users/chakrava/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sqlformat-0.1.8/src/tokenizer.rs:

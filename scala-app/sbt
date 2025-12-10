@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# SBT Launcher Script for Damn Vulnerable SCA
+# This script downloads and runs sbt if not installed
+
+set -e
+
+SBT_VERSION="1.5.5"
+SBT_JAR="sbt-launch.jar"
+SBT_URL="https://repo1.maven.org/maven2/org/scala-sbt/sbt-launch/${SBT_VERSION}/sbt-launch-${SBT_VERSION}.jar"
+SBT_DIR="$(dirname "$0")/.sbt"
+
+# Create .sbt directory if it doesn't exist
+mkdir -p "$SBT_DIR"
+
+# Download sbt-launch.jar if not present
+if [ ! -f "$SBT_DIR/$SBT_JAR" ]; then
+    echo "Downloading sbt-launch-${SBT_VERSION}.jar..."
+    curl -L -o "$SBT_DIR/$SBT_JAR" "$SBT_URL"
+fi
+
+# Run sbt
+exec java -Xms512M -Xmx1536M -Xss1M \
+    -XX:+CMSClassUnloadingEnabled \
+    -jar "$SBT_DIR/$SBT_JAR" "$@"

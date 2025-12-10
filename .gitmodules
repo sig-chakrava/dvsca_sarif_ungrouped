@@ -1,0 +1,72 @@
+# Damn Vulnerable SCA - Git Submodules
+# These submodules point to repositories with known vulnerabilities
+# For SCA testing of dependency discovery from git sources
+# DO NOT USE IN PRODUCTION!
+
+# ============================================
+# VULNERABLE SAMPLE REPOSITORIES
+# ============================================
+
+# Vulnerable Spring Boot sample (Log4j, Spring4Shell)
+[submodule "samples/spring-petclinic"]
+    path = samples/spring-petclinic
+    url = https://github.com/spring-projects/spring-petclinic.git
+    branch = main
+
+# Vulnerable Node.js sample
+[submodule "samples/nodegoat"]
+    path = samples/nodegoat
+    url = https://github.com/OWASP/NodeGoat.git
+    branch = master
+
+# Vulnerable Python/Django sample
+[submodule "samples/django-DefectDojo"]
+    path = samples/django-defectdojo
+    url = https://github.com/DefectDojo/django-DefectDojo.git
+    branch = master
+
+# Vulnerable Ruby/Rails sample
+[submodule "samples/railsgoat"]
+    path = samples/railsgoat
+    url = https://github.com/OWASP/railsgoat.git
+    branch = master
+
+# Vulnerable PHP sample
+[submodule "samples/DVWA"]
+    path = samples/dvwa
+    url = https://github.com/digininja/DVWA.git
+    branch = master
+
+# ============================================
+# DEPENDENCY LIBRARIES WITH VULNS
+# ============================================
+
+# Log4j vulnerable version (historical)
+[submodule "libs/log4j"]
+    path = libs/log4j
+    url = https://github.com/apache/logging-log4j2.git
+    branch = rel/2.14.1
+
+# Jackson vulnerable version
+[submodule "libs/jackson-databind"]
+    path = libs/jackson-databind
+    url = https://github.com/FasterXML/jackson-databind.git
+    branch = 2.9
+
+# Commons Collections
+[submodule "libs/commons-collections"]
+    path = libs/commons-collections
+    url = https://github.com/apache/commons-collections.git
+    branch = collections-3.2.1
+
+# ============================================
+# HOW TO INITIALIZE SUBMODULES
+# ============================================
+# To clone with submodules:
+#   git clone --recurse-submodules <repo-url>
+#
+# To initialize after clone:
+#   git submodule update --init --recursive
+#
+# To update to latest:
+#   git submodule update --remote --merge
